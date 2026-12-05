@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Plan — Home Space Planner",
+  "description": "An architectural home space planner with millimetre-accurate 2D floor plans and a synced white-clay 3D visualiser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
